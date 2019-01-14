@@ -9,6 +9,9 @@
 # --- Required options --- #
 ############################
 
+# The full website URL (used for canonical links, RSS, sitemap, etc.)
+url: "https://walragatver.github.io"
+
 # Name of website
 title: Toshal Agrawal
 
